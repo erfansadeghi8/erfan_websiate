@@ -116,7 +116,7 @@ export const PORTFOLIO_CONFIG = {
         version: '1.0.0',
         fileSize: '53.4 MB',
         releaseDate: '2026-12-22',
-        downloadUrl: 'https://github.com/erfansadeghi8/parkpin/releases/download/v1.0.0/app-release.apk](https://github.com/erfansadeghi8/parkpin/releases/download/v1.0.0/app-release.apk',
+        downloadUrl: 'https://github.com/erfansadeghi8/parkpin/releases/download/v1.0.0/app-release.apk',
         statusNote: 'Direct Android release APK from GitHub Releases.',
       },
     },
