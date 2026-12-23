@@ -29,6 +29,8 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+        env:
+          VITE_SITE_URL: https://erfansadeghi8.github.io/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

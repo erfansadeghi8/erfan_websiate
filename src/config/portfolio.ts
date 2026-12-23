@@ -33,7 +33,7 @@ export const PORTFOLIO_CONFIG = {
    * Final public URL after GitHub Pages deployment.
    * Used by the QR Code generator and Open Graph metadata.
    */
-  publicUrl: 'https://erfan-websiate.pages.dev/',
+  publicUrl: import.meta.env.VITE_SITE_URL || 'https://erfan-websiate.pages.dev/',
 
   personal: {
     name: 'Erfan Sadeghi',
