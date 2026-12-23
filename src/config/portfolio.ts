@@ -1,14 +1,29 @@
+export interface ApkReleaseInfo {
+  version: string;
+  fileSize: string;
+  releaseDate: string;
+  /**
+   * Direct GitHub Releases asset URL for the compiled release APK.
+   * Keep `null` until the APK is actually uploaded to GitHub Releases.
+   */
+  downloadUrl: string | null;
+  statusNote: string;
+}
+
 export interface ProjectItem {
   id: string;
   title: string;
   description: string;
   longDescription: string;
   technologies: string[];
+  features: string[];
   githubUrl: string | null;
   githubPlaceholderNote?: string;
+  iconUrl: string | null;
   screenshotUrl: string | null;
   accentFrom: string;
   accentTo: string;
+  apk: ApkReleaseInfo;
 }
 
 export interface SkillItem {
@@ -86,10 +101,24 @@ export const PORTFOLIO_CONFIG = {
       longDescription:
         'Parkpin is a Flutter and Dart mobile application built with flutter_map, Geolocator, Geocoding, GetX, and local persistence (GetStorage & SharedPreferences). Users can pin their parking location on a map, attach a photo with ImagePicker, and launch navigation back to their vehicle.',
       technologies: ['Flutter', 'Dart', 'flutter_map', 'Geolocator', 'GetX'],
+      features: [
+        'Pin parking location on interactive map',
+        'Attach parking spot photo with ImagePicker',
+        'Local storage with GetStorage & SharedPreferences',
+        'Navigate back to parked vehicle',
+      ],
       githubUrl: 'https://github.com/erfansadeghi8/parkpin',
+      iconUrl: '/images/apps/parkpin.jpg',
       screenshotUrl: null,
       accentFrom: 'from-blue-500/20',
       accentTo: 'to-cyan-500/20',
+      apk: {
+        version: '1.0.0',
+        fileSize: '53.4 MB',
+        releaseDate: '2026-12-22',
+        downloadUrl: null,
+        statusNote: 'Release APK built locally — upload to GitHub Releases to enable direct download.',
+      },
     },
     {
       id: 'techblog',
@@ -99,10 +128,24 @@ export const PORTFOLIO_CONFIG = {
       longDescription:
         'TechBlog is a full-stack mobile and backend project combining a Flutter & GetX client with a Node.js API and SQL Server database for publishing and reading technology articles.',
       technologies: ['Flutter', 'Dart', 'GetX', 'Node.js', 'SQL Server'],
+      features: [
+        'Flutter & GetX mobile client',
+        'Node.js backend REST API',
+        'SQL Server database integration',
+        'Browse and read technology articles',
+      ],
       githubUrl: 'https://github.com/erfansadeghi8/techblog',
+      iconUrl: '/images/apps/techblog.png',
       screenshotUrl: null,
-      accentFrom: 'from-emerald-500/20',
-      accentTo: 'to-teal-500/20',
+      accentFrom: 'from-purple-500/20',
+      accentTo: 'to-orange-500/20',
+      apk: {
+        version: '1.0.0',
+        fileSize: '60.9 MB',
+        releaseDate: '2026-08-24',
+        downloadUrl: null,
+        statusNote: 'Release APK built locally — upload to GitHub Releases to enable direct download.',
+      },
     },
     {
       id: 'lyra-music-player',
@@ -112,10 +155,24 @@ export const PORTFOLIO_CONFIG = {
       longDescription:
         'Lyra Music Player is built with Flutter and Dart, featuring playlists, background audio playback, and clean state management for a smooth listening experience.',
       technologies: ['Flutter', 'Dart', 'Audio Service'],
+      features: [
+        'Modern music playback interface',
+        'Playlist management',
+        'Background audio playback with Audio Service',
+        'Clean state management',
+      ],
       githubUrl: 'https://github.com/erfansadeghi8/flutter-music-player',
+      iconUrl: '/images/apps/lyra-music-player.png',
       screenshotUrl: null,
-      accentFrom: 'from-violet-500/20',
-      accentTo: 'to-fuchsia-500/20',
+      accentFrom: 'from-blue-600/20',
+      accentTo: 'to-indigo-500/20',
+      apk: {
+        version: '1.0.0',
+        fileSize: '73.1 MB',
+        releaseDate: '2026-12-09',
+        downloadUrl: null,
+        statusNote: 'Release APK built locally — upload to GitHub Releases to enable direct download.',
+      },
     },
     {
       id: 'currency-rate',
@@ -125,10 +182,23 @@ export const PORTFOLIO_CONFIG = {
       longDescription:
         'CurrencyRate is a Flutter and Dart application focused on tracking currency exchange rates and prices in a clean, readable mobile interface.',
       technologies: ['Flutter', 'Dart'],
+      features: [
+        'Live currency exchange rate tracking',
+        'Clean, readable price list UI',
+        'Built with Flutter & Dart',
+      ],
       githubUrl: 'https://github.com/erfansadeghi8/CurrencyRate',
+      iconUrl: '/images/apps/currency-rate.png',
       screenshotUrl: null,
-      accentFrom: 'from-cyan-500/20',
-      accentTo: 'to-emerald-500/20',
+      accentFrom: 'from-amber-500/20',
+      accentTo: 'to-yellow-500/20',
+      apk: {
+        version: '1.0.0',
+        fileSize: '45.6 MB',
+        releaseDate: '2026-12-16',
+        downloadUrl: null,
+        statusNote: 'Release APK built locally — upload to GitHub Releases to enable direct download.',
+      },
     },
     {
       id: 'travel',
@@ -138,10 +208,23 @@ export const PORTFOLIO_CONFIG = {
       longDescription:
         'Travel is a Flutter and Dart mobile application crafted to help users browse destinations, discover curated travel experiences, and plan trips with a modern interface.',
       technologies: ['Flutter', 'Dart'],
+      features: [
+        'Explore destinations and travel guides',
+        'Modern card-based discovery UI',
+        'Built with Flutter & Dart',
+      ],
       githubUrl: 'https://github.com/erfansadeghi8/Travel',
-      screenshotUrl: null,
+      iconUrl: '/images/apps/travel.jpg',
+      screenshotUrl: '/images/apps/travel.jpg',
       accentFrom: 'from-amber-500/20',
       accentTo: 'to-rose-500/20',
+      apk: {
+        version: '1.0.0',
+        fileSize: '116.4 MB',
+        releaseDate: '2026-12-16',
+        downloadUrl: null,
+        statusNote: 'Release APK built locally — upload to GitHub Releases to enable direct download.',
+      },
     },
   ] as ProjectItem[],
 
